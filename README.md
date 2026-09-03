@@ -63,7 +63,20 @@
 <a href="https://apps.microsoft.com/detail/9N64RS7CD501"><img src="https://img.shields.io/badge/Money%20League-Microsoft%20Store-0078D4?style=flat-square&labelColor=191F28&logo=windows&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Games-itch.io%20%C2%B7%20GameJolt-FA5C5C?style=flat-square&labelColor=191F28&logo=itchdotio&logoColor=white" />
 
-<sub>토스 미니앱은 토스 앱 안에서만 열려 공개 주소가 없습니다.</sub>
+<br /><br />
+
+**코드로 공개한 것**
+
+### [UR Quant](https://github.com/Rainforest-0305/UR-Quant)
+
+한국 시장 자동매매 시스템입니다. 전략과 백테스트, 그리고 **무엇을 왜 기각했는지**를 같이 공개합니다.
+
+<sub>채택 기준은 하드게이트입니다 — `IS > 0` **and** `OOS 평균 > 0` **and** `OOS PF > 1.1`. 부분 개선은 기각입니다.<br />
+성공한 전략만 올린 저장소는 많습니다. 이건 <b>기각 사전</b>이 같이 있습니다.</sub>
+
+<br />
+
+<a href="https://github.com/Rainforest-0305/UR-Quant"><img src="https://img.shields.io/badge/UR%20Quant-%EC%A0%84%EB%9E%B5%20%C2%B7%20%EB%B0%B1%ED%85%8C%EC%8A%A4%ED%8A%B8%20%C2%B7%20%EA%B8%B0%EA%B0%81%20%EC%82%AC%EC%A0%84-0064FF?style=for-the-badge&labelColor=191F28&logo=github&logoColor=white" /></a>
 
 </div>
 
