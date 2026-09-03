@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="186" viewBox="0 0 430 186" role="img" aria-label="Shipping record">
+<text x="16" y="26" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Pretendard,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#0064FF" text-anchor="start">Shipping record</text>
+<rect x="16" y="36" width="34" height="2.5" rx="1.25" fill="#0064FF"/>
+<text x="16" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Pretendard,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#8B95A1" text-anchor="start">Live apps on Apps in Toss</text>
+<text x="414" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Pretendard,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#0064FF" text-anchor="end">13</text>
+<rect x="16" y="77" width="398" height="1" fill="#E5E8EB" opacity="0.55"/>
+<text x="16" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Pretendard,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#8B95A1" text-anchor="start">First release to 13th</text>
+<text x="414" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Pretendard,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#0064FF" text-anchor="end">34 days</text>
+<rect x="16" y="105" width="398" height="1" fill="#E5E8EB" opacity="0.55"/>
+<text x="16" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Pretendard,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#8B95A1" text-anchor="start">Categories shipped</text>
+<text x="414" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Pretendard,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#0064FF" text-anchor="end">6</text>
+<rect x="16" y="133" width="398" height="1" fill="#E5E8EB" opacity="0.55"/>
+<text x="16" y="152" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Pretendard,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#8B95A1" text-anchor="start">Public repositories</text>
+<text x="414" y="152" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Pretendard,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#0064FF" text-anchor="end">10</text>
+<text x="16" y="173" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Pretendard,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#98A2AD" text-anchor="start">self-generated · never rate-limited</text>
+</svg>
