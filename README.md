@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1428,45:0B4F9E,100:0064FF&height=230&section=header&text=Hello,%20Urim.&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=It%27s%20World.&descAlign=50&descAlignY=57&descSize=26&animation=fadeIn" alt="Hello, Urim. It's World." />
 
 <a href="https://mirialert.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1400&color=0064FF&center=true&vCenter=true&width=760&height=44&lines=13+apps+shipped+in+34+days;Markets+%C2%B7+Data+%C2%B7+LLM+agents;I+break+every+checker+before+I+trust+it" alt="13 apps shipped in 34 days · Markets · Data · LLM agents" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1400&color=0064FF&center=true&vCenter=true&width=760&height=44&lines=Strategic+but+fast.+Bold+but+flawless.;Business+%C2%B7+Economics+%C2%B7+Statistics;I+break+every+checker+before+I+trust+it" alt="Strategic but fast. Bold but flawless. · Business · Economics · Statistics · I break every checker before I trust it" />
 </a>
 
 <br />
