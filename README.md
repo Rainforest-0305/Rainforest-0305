@@ -28,7 +28,7 @@
 
 ## 🚀 Shipped
 
-**Apps in Toss 에 13개가 살아 있습니다. 첫 출시 2026-07-29, 열세 번째 2026-09-01 — 34일.**
+**Apps in Toss 13개 · App Store 6개 · Google Play 8개가 살아 있습니다.**
 
 <sub>기획 · 디자인 · 개발 · 광고 · 운영까지 전부 직접. 아래는 실제 스토어 아이콘입니다.</sub>
 
@@ -57,26 +57,30 @@
 
 <br />
 
-**밖으로도 나가 있습니다**
+**앱스토어에도 있습니다**
 
+<a href="https://apps.apple.com/kr/app/id6821541013"><img src="https://img.shields.io/badge/%EB%AF%B8%EB%A6%AC-App%20Store-0064FF?style=flat-square&labelColor=191F28&logo=apple&logoColor=white" /></a>
+<a href="https://apps.apple.com/kr/app/id6808453225"><img src="https://img.shields.io/badge/%ED%95%B4%EC%98%A4%EB%A6%84-App%20Store-0064FF?style=flat-square&labelColor=191F28&logo=apple&logoColor=white" /></a>
+<a href="https://apps.apple.com/kr/app/id6829368917"><img src="https://img.shields.io/badge/%EA%BE%B9-App%20Store-0064FF?style=flat-square&labelColor=191F28&logo=apple&logoColor=white" /></a>
+<a href="https://apps.apple.com/kr/app/id6829376150"><img src="https://img.shields.io/badge/%EB%A8%B8%EB%8B%88%20%EB%A6%AC%EA%B7%B8-App%20Store-0064FF?style=flat-square&labelColor=191F28&logo=apple&logoColor=white" /></a>
+<a href="https://apps.apple.com/kr/app/id6829376243"><img src="https://img.shields.io/badge/%EB%84%A4%EC%98%A8%20%EC%8A%A4%EB%A0%88%EB%93%9C-App%20Store-0064FF?style=flat-square&labelColor=191F28&logo=apple&logoColor=white" /></a>
+<a href="https://apps.apple.com/kr/app/id6829286574"><img src="https://img.shields.io/badge/%EC%98%A4%EC%A7%81%EC%A3%BC%EB%8B%98-App%20Store-0064FF?style=flat-square&labelColor=191F28&logo=apple&logoColor=white" /></a>
+<br />
+<a href="https://play.google.com/store/apps/details?id=kr.miri.gongsi"><img src="https://img.shields.io/badge/%EB%AF%B8%EB%A6%AC-Google%20Play-34A853?style=flat-square&labelColor=191F28&logo=googleplay&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.rimi.haeoreum"><img src="https://img.shields.io/badge/%ED%95%B4%EC%98%A4%EB%A6%84-Google%20Play-34A853?style=flat-square&labelColor=191F28&logo=googleplay&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.rimi.kkuk"><img src="https://img.shields.io/badge/%EA%BE%B9-Google%20Play-34A853?style=flat-square&labelColor=191F28&logo=googleplay&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.rimi.moneyleague"><img src="https://img.shields.io/badge/%EB%A8%B8%EB%8B%88%20%EB%A6%AC%EA%B7%B8-Google%20Play-34A853?style=flat-square&labelColor=191F28&logo=googleplay&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.rimi.neonthread"><img src="https://img.shields.io/badge/%EB%84%A4%EC%98%A8%20%EC%8A%A4%EB%A0%88%EB%93%9C-Google%20Play-34A853?style=flat-square&labelColor=191F28&logo=googleplay&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.rimi.onlyjesus"><img src="https://img.shields.io/badge/%EC%98%A4%EC%A7%81%EC%A3%BC%EB%8B%98-Google%20Play-34A853?style=flat-square&labelColor=191F28&logo=googleplay&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.rimi.hanttae"><img src="https://img.shields.io/badge/%ED%95%9C%EB%95%8C-Google%20Play-34A853?style=flat-square&labelColor=191F28&logo=googleplay&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.rimi.matjjok"><img src="https://img.shields.io/badge/%EB%A7%9E%EC%AA%BD-Google%20Play-34A853?style=flat-square&labelColor=191F28&logo=googleplay&logoColor=white" /></a>
+<br />
 <a href="https://mirialert.com"><img src="https://img.shields.io/badge/MIRI-%EC%9B%B9%20%C2%B7%20PWA-0064FF?style=flat-square&labelColor=191F28" /></a>
 <a href="https://apps.microsoft.com/detail/9N64RS7CD501"><img src="https://img.shields.io/badge/Money%20League-Microsoft%20Store-0078D4?style=flat-square&labelColor=191F28&logo=windows&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Games-itch.io%20%C2%B7%20GameJolt-FA5C5C?style=flat-square&labelColor=191F28&logo=itchdotio&logoColor=white" />
 
 <br /><br />
 
-**코드로 공개한 것**
-
-### [UR Quant](https://github.com/Rainforest-0305/UR-Quant)
-
-한국 시장 자동매매 시스템입니다. 전략과 백테스트, 그리고 **무엇을 왜 기각했는지**를 같이 공개합니다.
-
-<sub>채택 기준은 하드게이트입니다 — `IS > 0` **and** `OOS 평균 > 0` **and** `OOS PF > 1.1`. 부분 개선은 기각입니다.<br />
-성공한 전략만 올린 저장소는 많습니다. 이건 <b>기각 사전</b>이 같이 있습니다.</sub>
-
-<br />
-
-<a href="https://github.com/Rainforest-0305/UR-Quant"><img src="https://img.shields.io/badge/UR%20Quant-%EC%A0%84%EB%9E%B5%20%C2%B7%20%EB%B0%B1%ED%85%8C%EC%8A%A4%ED%8A%B8%20%C2%B7%20%EA%B8%B0%EA%B0%81%20%EC%82%AC%EC%A0%84-0064FF?style=for-the-badge&labelColor=191F28&logo=github&logoColor=white" /></a>
 
 </div>
 
